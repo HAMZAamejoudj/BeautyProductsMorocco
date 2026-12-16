@@ -102,9 +102,9 @@ export const HOME_COPY: Record<
     },
     faqs: [
       {
-        question: "How does Beauty Products Morocco relate to Moroccan Organica?",
+        question: "Where are Beauty Products Morocco operations located?",
         answer:
-          "Beauty Products Morocco operates in direct affiliation with Moroccan Organica from Route Allal El Fassi in Marrakech, with extraction and production facilities in Agadir. We state this shared ownership transparently.",
+          "Beauty Products Morocco coordinates B2B exports from Route Allal El Fassi in Marrakech, with extraction and production facilities in Agadir.",
       },
       {
         question: "Can we combine multiple Moroccan beauty products in one wholesale shipment?",
@@ -204,9 +204,9 @@ export const HOME_COPY: Record<
     },
     faqs: [
       {
-        question: "Quel est le lien entre Beauty Products Morocco et Moroccan Organica ?",
+        question: "Où sont situées les opérations de Beauty Products Morocco ?",
         answer:
-          "Beauty Products Morocco opère en affiliation directe avec Moroccan Organica depuis Route Allal El Fassi à Marrakech, avec production à Agadir.",
+          "Beauty Products Morocco coordonne les exportations B2B depuis Route Allal El Fassi à Marrakech, avec nos installations de production à Agadir.",
       },
       {
         question: "Peut-on panacher plusieurs produits dans une même commande ?",
@@ -306,9 +306,9 @@ export const HOME_COPY: Record<
     },
     faqs: [
       {
-        question: "ما العلاقة بين Beauty Products Morocco و Moroccan Organica؟",
+        question: "أين تقع مكاتب ومنشآت Beauty Products Morocco؟",
         answer:
-          "تعمل المنصة بشراكة مباشرة مع Moroccan Organica من الحي الصناعي سيدي غانم بمراكش (القطعة 377 رقم 3/6)، مع منشآت الإنتاج في أكادير.",
+          "ننسق طلبات التصدير من شارع علال الفاسي بمراكش، مع منشآت الإنتاج والاستخلاص في أكادير.",
       },
       {
         question: "هل يمكن دمج عدة منتجات في شحنة جملة واحدة؟",
@@ -408,9 +408,9 @@ export const HOME_COPY: Record<
     },
     faqs: [
       {
-        question: "¿Cuál es la relación entre Beauty Products Morocco y Moroccan Organica?",
+        question: "¿Dónde operan las instalaciones de Beauty Products Morocco?",
         answer:
-          "Operamos en afiliación directa con Moroccan Organica desde Route Allal El Fassi en Marrakech, con planta en Agadir.",
+          "Coordinamos las exportaciones B2B desde Route Allal El Fassi en Marrakech, con planta de extracción y producción en Agadir.",
       },
       {
         question: "¿Se pueden combinar varios productos en un pedido mayorista?",

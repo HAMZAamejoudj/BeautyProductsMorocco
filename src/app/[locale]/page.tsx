@@ -597,7 +597,7 @@ export default async function HomePage({
             <div className="relative aspect-[16/10] overflow-hidden rounded-3xl border border-[#DCE4CE] bg-[#FFFEF7]">
               <Image
                 src="/images/brand/logistics.webp"
-                alt="Marrakech export logistics and Moroccan Organica supply desk"
+                alt="Marrakech export logistics and supply coordination desk"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

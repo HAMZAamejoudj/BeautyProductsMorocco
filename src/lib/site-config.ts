@@ -1,6 +1,5 @@
 export const SITE_CONFIG = {
   brandName: "Beauty Products Morocco",
-  legalAffiliatedBrand: "Moroccan Organica",
   canonicalOrigin:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
     "https://www.beautyproductsmorocco.com",

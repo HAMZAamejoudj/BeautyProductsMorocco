@@ -9,7 +9,7 @@ export const PRIVATE_LABEL_DATA: Record<AppLocale, EditorialPageData> = {
     eyebrow: "Branded Product Development",
     h1: "Private Label Moroccan Beauty Collections",
     intro:
-      "Our Private Label program turns verified Moroccan oils, clays, floral waters, Savon Beldi, lip balms, and hammam accessories into retail-ready SKUs carrying your brand identity—operated alongside our sister production capabilities at Moroccan Organica.",
+      "Our Private Label program turns verified Moroccan oils, clays, floral waters, Savon Beldi, lip balms, and hammam accessories into retail-ready SKUs carrying your brand identity.",
     blocks: [
       {
         id: "distinction",

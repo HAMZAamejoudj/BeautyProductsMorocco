@@ -72,7 +72,6 @@ export function buildOrganizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: SITE_CONFIG.brandName,
-    alternateName: SITE_CONFIG.legalAffiliatedBrand,
     url: SITE_CONFIG.canonicalOrigin,
     logo: `${SITE_CONFIG.canonicalOrigin}/images/brand/logo-horizontal.webp`,
     email: SITE_CONFIG.contact.email,
@@ -83,7 +82,6 @@ export function buildOrganizationJsonLd() {
       addressLocality: "Marrakech",
       addressCountry: "MA",
     },
-    sameAs: [SITE_CONFIG.socials.affiliatedUrl],
   };
 }
 

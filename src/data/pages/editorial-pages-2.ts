@@ -112,18 +112,18 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   en: {
     seoTitle: "About Beauty Products Morocco | Marrakech Desk and Agadir Facility",
     seoDescription:
-      "Learn about Beauty Products Morocco, operated in affiliation with Moroccan Organica from Route Allal El Fassi in Marrakech with production in Agadir.",
+      "Learn about Beauty Products Morocco, operating from Route Allal El Fassi in Marrakech with production in Agadir.",
     eyebrow: "Company Identity",
     h1: "About Beauty Products Morocco",
     intro:
-      "Beauty Products Morocco is a dedicated B2B Moroccan beauty supply platform operated in direct affiliation with Moroccan Organica, connecting international brands, spas, and distributors with 16 verified product families.",
+      "Beauty Products Morocco is a dedicated B2B Moroccan beauty supply platform connecting international brands, spas, and distributors with 16 verified product families.",
     blocks: [
       {
         id: "operations",
         heading: "Verified Operations in Marrakesh and Agadir",
         paragraphs: [
           "Our commercial and export coordination desk is located at Route Allal El Fassi, Marrakech, Morocco, while extraction, processing, and bulk preparation take place at our production facilities in Agadir.",
-          "We maintain full transparency regarding our affiliation with Moroccan Organica (order@beautyproductsmorocco.com, +212 726-864565) rather than inventing separate shell companies or fictional factories.",
+          "For commercial inquiries, wholesale quotes, and documentation requests, contact our Marrakech export desk directly at order@beautyproductsmorocco.com or +212 726-864565.",
         ],
       },
       {
@@ -138,11 +138,11 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   fr: {
     seoTitle: "À Propos | Beauty Products Morocco — Marrakech et Agadir",
     seoDescription:
-      "Découvrez Beauty Products Morocco, opéré en affiliation avec Moroccan Organica depuis Route Allal El Fassi à Marrakech avec production à Agadir.",
+      "Découvrez Beauty Products Morocco, opérant depuis Route Allal El Fassi à Marrakech avec production à Agadir.",
     eyebrow: "Identité Entreprise",
     h1: "À Propos de Beauty Products Morocco",
     intro:
-      "Beauty Products Morocco est une plateforme B2B dédiée à l'exportation de 16 familles de beauté marocaines, opérée en affiliation directe avec Moroccan Organica.",
+      "Beauty Products Morocco est une plateforme B2B dédiée à l'exportation de 16 familles de beauté marocaines pour les marques, spas et distributeurs.",
     blocks: [
       {
         id: "operations",
@@ -156,11 +156,11 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   ar: {
     seoTitle: "من نحن | Beauty Products Morocco — مراكش وأكادير",
     seoDescription:
-      "تعرف على Beauty Products Morocco الشريكة مع Moroccan Organica انطلاقاً من شارع علال الفاسي بمراكش ومنشآت الإنتاج في أكادير.",
+      "تعرف على Beauty Products Morocco انطلاقاً من شارع علال الفاسي بمراكش ومنشآت الإنتاج في أكادير.",
     eyebrow: "هوية الشركة",
     h1: "من نحن — Beauty Products Morocco",
     intro:
-      "منصة متخصصة لتوريد 16 عائلة من منتجات التجميل المغربية للأعمال، تعمل بشراكة مباشرة وشفافة مع Moroccan Organica.",
+      "منصة متخصصة لتوريد 16 عائلة من منتجات التجميل المغربية للأعمال والعلامات التجارية والمنتجعات.",
     blocks: [
       {
         id: "operations",
@@ -174,11 +174,11 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   es: {
     seoTitle: "Sobre Nosotros | Beauty Products Morocco — Marrakech y Agadir",
     seoDescription:
-      "Conozca Beauty Products Morocco, operado en afiliación con Moroccan Organica desde Route Allal El Fassi en Marrakech y planta en Agadir.",
+      "Conozca Beauty Products Morocco, operando desde Route Allal El Fassi en Marrakech con planta en Agadir.",
     eyebrow: "Identidad Corporativa",
     h1: "Sobre Beauty Products Morocco",
     intro:
-      "Plataforma B2B especializada en 16 familias de belleza marroquí, operada en afiliación directa con Moroccan Organica.",
+      "Plataforma B2B especializada en 16 familias de belleza marroquí para marcas, spas y distribuidores internacionales.",
     blocks: [
       {
         id: "operations",

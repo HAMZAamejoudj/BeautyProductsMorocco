@@ -32,7 +32,7 @@ export default async function PrivacyPolicyPage({ params }: { params: Promise<{ 
       <h1 className="heading-page text-[#292B28]">{TITLES[appLocale]}</h1>
       <div className="mt-6 space-y-4 rounded-2xl border border-[#DED8CE] bg-white p-8 text-base leading-relaxed text-[#696B64]">
         <p>
-          {SITE_CONFIG.brandName} (operated in affiliation with {SITE_CONFIG.legalAffiliatedBrand}, {SITE_CONFIG.contact.address}) collects business contact details submitted voluntarily through our Quotation and Contact forms solely to prepare commercial proposals, dispatch requested product documentation (COA, TDS, SDS), and coordinate sample or export shipments.
+          {SITE_CONFIG.brandName} ({SITE_CONFIG.contact.address}) collects business contact details submitted voluntarily through our Quotation and Contact forms solely to prepare commercial proposals, dispatch requested product documentation (COA, TDS, SDS), and coordinate sample or export shipments.
         </p>
         <p>
           We do not sell or rent buyer contact information to third parties. For data access or deletion requests, email{" "}

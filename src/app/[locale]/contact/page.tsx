@@ -23,7 +23,7 @@ const CONTACT_COPY: Record<
 > = {
   en: {
     seoTitle: "Contact Beauty Products Morocco | Marrakech Export Desk",
-    seoDescription: "Contact Beauty Products Morocco (affiliated with Moroccan Organica) in Marrakesh for wholesale pricing, private label, samples, and COA/SDS documentation.",
+    seoDescription: "Contact Beauty Products Morocco in Marrakech for wholesale pricing, private label, samples, and COA/SDS documentation.",
     eyebrow: "Direct Commercial Desk",
     h1: "Contact Our Marrakech Export Team",
     intro: "Reach our commercial team directly for wholesale price lists, private-label packaging guidance, sample evaluation dispatches, or batch documentation requests.",
@@ -39,7 +39,7 @@ const CONTACT_COPY: Record<
   },
   fr: {
     seoTitle: "Contact | Beauty Products Morocco — Marrakech",
-    seoDescription: "Contactez notre bureau export à Marrakech (affilié à Moroccan Organica) pour devis gros, marque blanche, échantillons et documents COA/SDS.",
+    seoDescription: "Contactez notre bureau export à Marrakech pour devis gros, marque blanche, échantillons et documents COA/SDS.",
     eyebrow: "Bureau Commercial Direct",
     h1: "Contacter Notre Équipe Export à Marrakech",
     intro: "Contactez notre équipe pour vos tarifs de gros, projets marque blanche, envois d'échantillons ou demandes de fiches techniques.",
@@ -55,7 +55,7 @@ const CONTACT_COPY: Record<
   },
   ar: {
     seoTitle: "اتصل بنا | Beauty Products Morocco — مكتب مراكش",
-    seoDescription: "تواصل مع مكتب التصدير في مراكش (بالتعاون مع Moroccan Organica) لطلبات الجملة والعلامة الخاصة والعينات ووثائق الجودة.",
+    seoDescription: "تواصل مع مكتب التصدير في مراكش لطلبات الجملة والعلامة الخاصة والعينات ووثائق الجودة.",
     eyebrow: "التواصل التجاري المباشر",
     h1: "تواصل مع فريق التصدير في مراكش",
     intro: "تواصل معنا لطلبات أسعار الجملة، مشاريع العلامة الخاصة، إرسال العينات أو طلب وثائق الجودة.",
@@ -71,7 +71,7 @@ const CONTACT_COPY: Record<
   },
   es: {
     seoTitle: "Contacto | Beauty Products Morocco — Marrakech",
-    seoDescription: "Contacte con nuestra oficina en Marrakech (afiliada a Moroccan Organica) para presupuestos mayoristas, marca blanca, muestras y documentación.",
+    seoDescription: "Contacte con nuestra oficina en Marrakech para presupuestos mayoristas, marca blanca, muestras y documentación.",
     eyebrow: "Contacto Comercial Directo",
     h1: "Contacte con Nuestro Equipo de Exportación",
     intro: "Escriba a nuestro equipo para listas mayoristas, proyectos de marca blanca, envío de muestras o documentación técnica.",
