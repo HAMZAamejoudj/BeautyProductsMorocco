@@ -7,6 +7,7 @@ import { LOCALE_LABELS, routing, type AppLocale } from "@/i18n/routing";
 import { QuoteProvider } from "@/components/quote/QuoteContext";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -67,6 +68,7 @@ export default async function LocaleLayout({
               <div className="relative z-10">{children}</div>
             </main>
             <Footer locale={appLocale} />
+            <FloatingWhatsApp locale={appLocale} />
           </QuoteProvider>
         </NextIntlClientProvider>
       </body>
