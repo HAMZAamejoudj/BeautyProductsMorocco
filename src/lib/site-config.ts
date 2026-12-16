@@ -6,18 +6,15 @@ export const SITE_CONFIG = {
     "https://www.beautyproductsmorocco.com",
   allowIndexing: process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true",
   contact: {
-    email: "orders@moroccanorganica.com",
-    phoneDisplay: "+212 648-273228",
-    phoneHref: "+212648273228",
+    email: "order@beautyproductsmorocco.com",
+    phoneDisplay: "+212 726-864565",
+    phoneHref: "+212726864565",
     whatsappUrl:
-      "https://wa.me/212648273228?text=Hello%2C%20I%20am%20interested%20in%20Beauty%20Products%20Morocco%20wholesale%20and%20private%20label%20supply.",
-    address: "Lot 377 N°3/6 Sidi Ghanem Zone Industrielle, 40110 Marrakesh, Morocco",
+      "https://wa.me/212726864565?text=Hello%2C%20I%20am%20interested%20in%20Beauty%20Products%20Morocco%20wholesale%20and%20private%20label%20supply.",
+    address: "Route Allal El Fassi, Marrakech, Morocco",
     factoryNote: "Production and extraction facilities located in Agadir, Morocco",
   },
   socials: {
-    instagram: "https://www.instagram.com/moroccanorganic/",
-    facebook: "https://www.facebook.com/moroccanorganica/",
-    tiktok: "https://www.tiktok.com/@moroccanorganica",
     affiliatedUrl: "https://www.moroccanorganica.com/",
   },
 } as const;

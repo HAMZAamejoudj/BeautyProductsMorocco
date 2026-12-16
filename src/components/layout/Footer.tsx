@@ -123,17 +123,6 @@ export async function Footer({ locale }: { locale: AppLocale }) {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-6 text-xs text-[#E7EED0]/80 sm:flex-row sm:items-center">
           <p>{tFooter("rights")}</p>
-          <div className="flex gap-4">
-            <a href={SITE_CONFIG.socials.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
-              Instagram
-            </a>
-            <a href={SITE_CONFIG.socials.facebook} target="_blank" rel="noopener noreferrer" className="hover:text-white">
-              Facebook
-            </a>
-            <a href={SITE_CONFIG.socials.tiktok} target="_blank" rel="noopener noreferrer" className="hover:text-white">
-              TikTok
-            </a>
-          </div>
         </div>
       </div>
     </footer>

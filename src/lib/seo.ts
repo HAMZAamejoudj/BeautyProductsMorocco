@@ -79,17 +79,11 @@ export function buildOrganizationJsonLd() {
     telephone: SITE_CONFIG.contact.phoneDisplay,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Lot 377 N°3/6 Sidi Ghanem Zone Industrielle",
-      addressLocality: "Marrakesh",
-      postalCode: "40110",
+      streetAddress: "Route Allal El Fassi",
+      addressLocality: "Marrakech",
       addressCountry: "MA",
     },
-    sameAs: [
-      SITE_CONFIG.socials.affiliatedUrl,
-      SITE_CONFIG.socials.instagram,
-      SITE_CONFIG.socials.facebook,
-      SITE_CONFIG.socials.tiktok,
-    ],
+    sameAs: [SITE_CONFIG.socials.affiliatedUrl],
   };
 }
 

@@ -112,7 +112,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   en: {
     seoTitle: "About Beauty Products Morocco | Marrakech Desk and Agadir Facility",
     seoDescription:
-      "Learn about Beauty Products Morocco, operated in affiliation with Moroccan Organica from Sidi Ghanem Industrial Zone in Marrakesh with production in Agadir.",
+      "Learn about Beauty Products Morocco, operated in affiliation with Moroccan Organica from Route Allal El Fassi in Marrakech with production in Agadir.",
     eyebrow: "Company Identity",
     h1: "About Beauty Products Morocco",
     intro:
@@ -122,8 +122,8 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
         id: "operations",
         heading: "Verified Operations in Marrakesh and Agadir",
         paragraphs: [
-          "Our commercial and export coordination desk is located at Lot 377 N°3/6 Sidi Ghanem Zone Industrielle, 40110 Marrakesh, Morocco, while extraction, processing, and bulk preparation take place at our production facilities in Agadir.",
-          "We maintain full transparency regarding our affiliation with Moroccan Organica (orders@moroccanorganica.com, +212 648-273228) rather than inventing separate shell companies or fictional factories.",
+          "Our commercial and export coordination desk is located at Route Allal El Fassi, Marrakech, Morocco, while extraction, processing, and bulk preparation take place at our production facilities in Agadir.",
+          "We maintain full transparency regarding our affiliation with Moroccan Organica (order@beautyproductsmorocco.com, +212 726-864565) rather than inventing separate shell companies or fictional factories.",
         ],
       },
       {
@@ -138,7 +138,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   fr: {
     seoTitle: "À Propos | Beauty Products Morocco — Marrakech et Agadir",
     seoDescription:
-      "Découvrez Beauty Products Morocco, opéré en affiliation avec Moroccan Organica depuis Sidi Ghanem à Marrakech avec production à Agadir.",
+      "Découvrez Beauty Products Morocco, opéré en affiliation avec Moroccan Organica depuis Route Allal El Fassi à Marrakech avec production à Agadir.",
     eyebrow: "Identité Entreprise",
     h1: "À Propos de Beauty Products Morocco",
     intro:
@@ -148,7 +148,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
         id: "operations",
         heading: "Bureaux à Marrakech et Production à Agadir",
         paragraphs: [
-          "Coordination export : Lot 377 N°3/6 Zone Industrielle Sidi Ghanem, 40110 Marrakech, Maroc. Usine de production et d'extraction située à Agadir.",
+          "Coordination export : Route Allal El Fassi, Marrakech, Maroc. Usine de production et d'extraction située à Agadir.",
         ],
       },
     ],
@@ -156,7 +156,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   ar: {
     seoTitle: "من نحن | Beauty Products Morocco — مراكش وأكادير",
     seoDescription:
-      "تعرف على Beauty Products Morocco الشريكة مع Moroccan Organica انطلاقاً من سيدي غانم بمراكش ومنشآت الإنتاج في أكادير.",
+      "تعرف على Beauty Products Morocco الشريكة مع Moroccan Organica انطلاقاً من شارع علال الفاسي بمراكش ومنشآت الإنتاج في أكادير.",
     eyebrow: "هوية الشركة",
     h1: "من نحن — Beauty Products Morocco",
     intro:
@@ -166,7 +166,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
         id: "operations",
         heading: "مكتب مراكش ومنشأة أكادير",
         paragraphs: [
-          "مكتب التنسيق والتصدير: القطعة 377 رقم 3/6 الحي الصناعي سيدي غانم، 40110 مراكش، المغرب، مع منشآت الإنتاج في أكادير.",
+          "مكتب التنسيق والتصدير: شارع علال الفاسي، مراكش، المغرب، مع منشآت الإنتاج في أكادير.",
         ],
       },
     ],
@@ -174,7 +174,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
   es: {
     seoTitle: "Sobre Nosotros | Beauty Products Morocco — Marrakech y Agadir",
     seoDescription:
-      "Conozca Beauty Products Morocco, operado en afiliación con Moroccan Organica desde Sidi Ghanem en Marrakech y planta en Agadir.",
+      "Conozca Beauty Products Morocco, operado en afiliación con Moroccan Organica desde Route Allal El Fassi en Marrakech y planta en Agadir.",
     eyebrow: "Identidad Corporativa",
     h1: "Sobre Beauty Products Morocco",
     intro:
@@ -184,7 +184,7 @@ export const ABOUT_DATA: Record<AppLocale, EditorialPageData> = {
         id: "operations",
         heading: "Oficina en Marrakech y Planta en Agadir",
         paragraphs: [
-          "Lot 377 N°3/6 Sidi Ghanem Zone Industrielle, 40110 Marrakech, Marruecos, con instalaciones de producción en Agadir.",
+          "Route Allal El Fassi, Marrakech, Marruecos, con instalaciones de producción en Agadir.",
         ],
       },
     ],

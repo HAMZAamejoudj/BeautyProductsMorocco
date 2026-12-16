@@ -32,6 +32,18 @@ export const PRIVATE_LABEL_DATA: Record<AppLocale, EditorialPageData> = {
           "Minimum order quantities depend on the specific container, closure, and label print run rather than a blanket one-size-fits-all figure. Sample evaluation is encouraged before label printing, and we provide INCI, COA, TDS, and SDS data to support your EU, UK, US, or GCC regulatory filings.",
         ],
       },
+      {
+        id: "label-designer",
+        heading: "Dedicated Label Design — EU and US Commercial Standards",
+        paragraphs: [
+          "We provide our Private Label clients with a dedicated designer who prepares commercial product labels compliant with European (EU) and American (US) cosmetic labeling requirements.",
+        ],
+        bullets: [
+          "Batch / lot production date and expiration / best-before date formatting",
+          "Compliant INCI ingredient lists, net weight or volume (ml / fl. oz. / g), and origin details",
+          "Print-ready artwork, barcode placement, and multilingual label layouts for your target market",
+        ],
+      },
     ],
   },
   fr: {
@@ -55,6 +67,18 @@ export const PRIVATE_LABEL_DATA: Record<AppLocale, EditorialPageData> = {
         heading: "Contenants et Matériaux",
         paragraphs: [
           "Verre ambré 10–100 ml, vaporisateurs 50–200 ml, pots 100–500 g, sachets kraft barrière, sticks lèvres et bandeaux Kessa.",
+        ],
+      },
+      {
+        id: "label-designer",
+        heading: "Designer Dédié — Étiquettes aux Normes Européennes et Américaines",
+        paragraphs: [
+          "Nous mettons à disposition de nos clients un designer dédié pour préparer les étiquettes commerciales de vos produits selon les normes européennes et américaines.",
+        ],
+        bullets: [
+          "Intégration de la date de lot / fabrication et de la date d'expiration (date de fin)",
+          "Liste INCI conforme, contenance nette (ml / fl. oz. / g) et mentions d'origine",
+          "Fichiers prêts à imprimer, code-barres et mise en page multilingue",
         ],
       },
     ],
@@ -82,6 +106,18 @@ export const PRIVATE_LABEL_DATA: Record<AppLocale, EditorialPageData> = {
           "قوارير زجاجية عنبرية 10–100 مل، بخاخات 50–200 مل، عبوات 100–500 جم، أكياس كرافت، أنابيب مرطب الشفاه وأغلفة كيس الحمام.",
         ],
       },
+      {
+        id: "label-designer",
+        heading: "مصمم مختص لملصقات المنتجات — المعايير الأوروبية والأمريكية",
+        paragraphs: [
+          "نوفر لعملائنا مصمماً مختصاً لإعداد ملصقات تجارية احترافية لمنتجاتكم وفق المعايير الأوروبية والأمريكية المعتمدة.",
+        ],
+        bullets: [
+          "إدراج تاريخ الدفعة / الإنتاج وتاريخ الانتهاء (الصلاحية) بشكل واضح ومنظم",
+          "تنسيق قائمة المكونات (INCI)، الوزن أو الحجم الصافي، وبيانات المنشأ",
+          "تصاميم جاهزة للطباعة مع الباركود ودعم اللغات المطلوبة للأسواق المستهدفة",
+        ],
+      },
     ],
   },
   es: {
@@ -105,6 +141,18 @@ export const PRIVATE_LABEL_DATA: Record<AppLocale, EditorialPageData> = {
         heading: "Envases Disponibles",
         paragraphs: [
           "Vidrio ámbar de 10–100 ml, pulverizadores de 50–200 ml, tarros de 100–500 g, bolsas kraft y sticks labiales.",
+        ],
+      },
+      {
+        id: "label-designer",
+        heading: "Diseñador Dedicado — Etiquetas bajo Normas Europeas y Estadounidenses",
+        paragraphs: [
+          "Ponemos a disposición de nuestros clientes un diseñador dedicado para preparar las etiquetas comerciales de sus productos conforme a las normativas europeas y estadounidenses.",
+        ],
+        bullets: [
+          "Inclusión de la fecha de lote/producción y la fecha de caducidad o vencimiento",
+          "Declaración INCI conforme, peso o volumen neto (ml / fl. oz. / g) e información de origen",
+          "Artes finales listos para imprenta, código de barras y diseño multilingüe",
         ],
       },
     ],

@@ -79,7 +79,7 @@ export const HOME_COPY: Record<
       "Microbiological screening for aqueous floral waters and milled botanical powders",
     ],
     wholesalePoints: [
-      "Consolidated mixed-SKU export orders from Marrakech Sidi Ghanem",
+      "Consolidated mixed-SKU export orders from Route Allal El Fassi, Marrakech",
       "Bulk formats from 1 L / 1 kg trials up to 25 L–200 L drums and 25 kg sacks",
       "Clear separation of cosmetic-grade vs. food-grade specifications",
     ],
@@ -104,7 +104,7 @@ export const HOME_COPY: Record<
       {
         question: "How does Beauty Products Morocco relate to Moroccan Organica?",
         answer:
-          "Beauty Products Morocco operates in direct affiliation with Moroccan Organica from Lot 377 N°3/6 Sidi Ghanem Industrial Zone in Marrakesh, with extraction and production facilities in Agadir. We state this shared ownership transparently.",
+          "Beauty Products Morocco operates in direct affiliation with Moroccan Organica from Route Allal El Fassi in Marrakech, with extraction and production facilities in Agadir. We state this shared ownership transparently.",
       },
       {
         question: "Can we combine multiple Moroccan beauty products in one wholesale shipment?",
@@ -181,7 +181,7 @@ export const HOME_COPY: Record<
       "Contrôle microbiologique sur les eaux florales et poudres",
     ],
     wholesalePoints: [
-      "Commandes mixtes consolidées depuis Marrakech Sidi Ghanem",
+      "Commandes mixtes consolidées depuis Route Allal El Fassi, Marrakech",
       "Formats vrac de 1 L / 1 kg aux fûts de 200 L et sacs de 25 kg",
       "Séparation claire entre qualité cosmétique et qualité alimentaire",
     ],
@@ -206,7 +206,7 @@ export const HOME_COPY: Record<
       {
         question: "Quel est le lien entre Beauty Products Morocco et Moroccan Organica ?",
         answer:
-          "Beauty Products Morocco opère en affiliation directe avec Moroccan Organica depuis la Zone Industrielle Sidi Ghanem à Marrakech (Lot 377 N°3/6), avec production à Agadir.",
+          "Beauty Products Morocco opère en affiliation directe avec Moroccan Organica depuis Route Allal El Fassi à Marrakech, avec production à Agadir.",
       },
       {
         question: "Peut-on panacher plusieurs produits dans une même commande ?",
@@ -385,7 +385,7 @@ export const HOME_COPY: Record<
       "Control microbiológico en aguas florales y polvos",
     ],
     wholesalePoints: [
-      "Pedidos mixtos consolidados desde Marrakech Sidi Ghanem",
+      "Pedidos mixtos consolidados desde Route Allal El Fassi, Marrakech",
       "Formatos desde 1 L / 1 kg hasta bidones de 200 L y sacos de 25 kg",
       "Separación clara entre grado cosmético y alimentario",
     ],
@@ -410,7 +410,7 @@ export const HOME_COPY: Record<
       {
         question: "¿Cuál es la relación entre Beauty Products Morocco y Moroccan Organica?",
         answer:
-          "Operamos en afiliación directa con Moroccan Organica desde la Zona Industrial Sidi Ghanem en Marrakech (Lot 377 N°3/6), con planta en Agadir.",
+          "Operamos en afiliación directa con Moroccan Organica desde Route Allal El Fassi en Marrakech, con planta en Agadir.",
       },
       {
         question: "¿Se pueden combinar varios productos en un pedido mayorista?",
